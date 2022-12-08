@@ -1,0 +1,11 @@
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Lista de Times\Lista de Times\bin\Debug\Lista de Times.exe.config
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Lista de Times\Lista de Times\bin\Debug\Lista de Times.exe
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Lista de Times\Lista de Times\bin\Debug\Lista de Times.pdb
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Lista de Times\Lista de Times\obj\Debug\Lista de Times.csprojResolveAssemblyReference.cache
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Lista de Times\Lista de Times\obj\Debug\Lista_de_Times.Properties.Resources.resources
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Lista de Times\Lista de Times\obj\Debug\Lista de Times.csproj.GenerateResource.Cache
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Lista de Times\Lista de Times\obj\Debug\Lista de Times.exe
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Lista de Times\Lista de Times\obj\Debug\Lista de Times.pdb
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Lista de Times\Lista de Times\obj\Debug\Lista_de_Times.formSplashScreen.resources
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Lista de Times\Lista de Times\obj\Debug\Lista_de_Times.formTimes.resources
+C:\Users\XP\Documents\Visual Studio 2012\Projects\Lista de Times\Lista de Times\obj\Debug\Lista_de_Times.formConsulta.resources
